@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1036767214629",
+    "project_id": "flutter-cats-10d24",
+    "storage_bucket": "flutter-cats-10d24.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036767214629:android:5756aea2f3c0a22dfdd3cc",
+        "android_client_info": {
+          "package_name": "com.example.test_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBjgKXsmTHz4dovvv7I0DwI3Y0nbkBSac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
